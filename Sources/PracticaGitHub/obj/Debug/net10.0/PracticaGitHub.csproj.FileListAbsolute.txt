@@ -1,0 +1,16 @@
+C:\Perssa\practica-perssa\Sources\PracticaGitHub\bin\Debug\net10.0\PracticaGitHub.exe
+C:\Perssa\practica-perssa\Sources\PracticaGitHub\bin\Debug\net10.0\PracticaGitHub.deps.json
+C:\Perssa\practica-perssa\Sources\PracticaGitHub\bin\Debug\net10.0\PracticaGitHub.runtimeconfig.json
+C:\Perssa\practica-perssa\Sources\PracticaGitHub\bin\Debug\net10.0\PracticaGitHub.dll
+C:\Perssa\practica-perssa\Sources\PracticaGitHub\bin\Debug\net10.0\PracticaGitHub.pdb
+C:\Perssa\practica-perssa\Sources\PracticaGitHub\obj\Debug\net10.0\PracticaGitHub.GeneratedMSBuildEditorConfig.editorconfig
+C:\Perssa\practica-perssa\Sources\PracticaGitHub\obj\Debug\net10.0\PracticaGitHub.AssemblyInfoInputs.cache
+C:\Perssa\practica-perssa\Sources\PracticaGitHub\obj\Debug\net10.0\PracticaGitHub.AssemblyInfo.cs
+C:\Perssa\practica-perssa\Sources\PracticaGitHub\obj\Debug\net10.0\PracticaGitHub.csproj.CoreCompileInputs.cache
+C:\Perssa\practica-perssa\Sources\PracticaGitHub\obj\Debug\net10.0\PracticaGitHub.sourcelink.json
+C:\Perssa\practica-perssa\Sources\PracticaGitHub\obj\Debug\net10.0\PracticaGitHub.dll
+C:\Perssa\practica-perssa\Sources\PracticaGitHub\obj\Debug\net10.0\refint\PracticaGitHub.dll
+C:\Perssa\practica-perssa\Sources\PracticaGitHub\obj\Debug\net10.0\PracticaGitHub.pdb
+C:\Perssa\practica-perssa\Sources\PracticaGitHub\obj\Debug\net10.0\PracticaGitHub.genruntimeconfig.cache
+C:\Perssa\practica-perssa\Sources\PracticaGitHub\obj\Debug\net10.0\ref\PracticaGitHub.dll
+C:\Perssa\practica-perssa\Sources\PracticaGitHub\obj\Debug\net10.0\Practica.6A54C490.Up2Date

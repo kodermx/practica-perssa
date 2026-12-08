@@ -1,0 +1,5 @@
+﻿// calcula los números primos hasta un número dado
+var numeros = PracticaGitHub.Numeros.NumerosPrimos(100);
+Console.WriteLine(string.Join(", ", numeros));
+
+// Agregar función para hacer lo mismo pero con números pares
