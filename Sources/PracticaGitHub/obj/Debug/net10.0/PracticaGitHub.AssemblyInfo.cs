@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PracticaGitHub")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cb7c82cd6906ea94d78974ed8907a73e1430de07")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9438013b70c80e3235dce19b5b20f132656aad33")]
 [assembly: System.Reflection.AssemblyProductAttribute("PracticaGitHub")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PracticaGitHub")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
