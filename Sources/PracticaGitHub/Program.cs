@@ -22,6 +22,32 @@ Console.WriteLine("Números pares hasta 10:");
 Console.WriteLine("Números pares hasta 50:");
 Console.WriteLine("Números pares hasta 30:");
 
+
+// Solicita la edad del usuario
+Console.WriteLine("Ingrese su edad:");
+var inputEdad = Console.ReadLine();
+
+if (!int.TryParse(inputEdad, out int edad) || edad < 0)
+{
+    Console.WriteLine("Por favor, ingrese una edad válida.");
+    return;
+}
+
+// Solicita las horas de sueño diarias
+Console.WriteLine("¿Cuántas horas duerme al día?");
+var inputSueno = Console.ReadLine();
+
+if (!double.TryParse(inputSueno, out double horasSueno)
+    || double.IsNaN(horasSueno)
+    || horasSueno < 0 || horasSueno > 24)
+{
+    Console.WriteLine("Ingrese un número de horas entre 0 y 24.");
+    return;
+}
+
+// Calcula los años de vida restantes
+PracticaGitHub.EsperanzaVida.CalcularVida(edad, horasSueno);
+
 /** 
  * Opciones para el curso:
  * 1) Construir un menú para todas las opciones que agregremos
