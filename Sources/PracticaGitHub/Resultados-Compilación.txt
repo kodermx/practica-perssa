@@ -1,0 +1,6 @@
+﻿La recompilación se inició a las 05:30 p. m....
+1>------ Operación Recompilar todo iniciada: proyecto: PracticaGitHub, configuración: Debug Any CPU ------
+Se ha restaurado C:\Users\wil\source\repos\practica-perssa\Sources\PracticaGitHub\PracticaGitHub.csproj (en 5 ms).
+1>  PracticaGitHub -> C:\Users\wil\source\repos\practica-perssa\Sources\PracticaGitHub\bin\Debug\net10.0\PracticaGitHub.dll
+========== Recompilar todo: 1 correcto, 0 con errores, 0 omitido ===========
+========== Recompilar completado a las 05:30 p. m. y tardó 03.032 segundos ==========

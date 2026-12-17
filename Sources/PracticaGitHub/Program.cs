@@ -9,8 +9,8 @@ while (true)
     Console.WriteLine("2. Ver la hora local y en Tokio");
     Console.WriteLine("3. Mostrar números pares");
     Console.WriteLine("4. Saludar en español y mandarín");
-    Console.WriteLine("5. Calcular días de vacaciones");
-    Console.WriteLine("6. Calcular años de vida restantes");
+    Console.WriteLine("5. Calcular años de vida restantes");
+    Console.WriteLine("6. Calcular días de vacaciones");
     Console.WriteLine("0. Salir");
     Console.Write("Seleccione una opción: ");
 
@@ -70,6 +70,32 @@ while (true)
             break;
 
         case "5":
+            // Solicita la edad del usuario
+            Console.WriteLine("Ingrese su edad:");
+            var inputEdad = Console.ReadLine();
+
+            if (!int.TryParse(inputEdad, out int edad) || edad < 0)
+            {
+                Console.WriteLine("Por favor, ingrese una edad válida.");
+                return;
+            }
+
+            // Solicita las horas de sueño diarias
+            Console.WriteLine("¿Cuántas horas duerme al día?");
+            var inputSueno = Console.ReadLine();
+
+            if (!double.TryParse(inputSueno, out double horasSueno)
+                || double.IsNaN(horasSueno)
+                || horasSueno < 0 || horasSueno > 24)
+            {
+                Console.WriteLine("Ingrese un número de horas entre 0 y 24.");
+                return;
+            }
+
+            // Calcula los años de vida restantes
+            PracticaGitHub.EsperanzaVida.CalcularVida(edad, horasSueno);
+
+            break;
         case "6":
             Console.WriteLine("Esta opción está pendiente de implementar.");
             break;
@@ -84,11 +110,6 @@ while (true)
             break;
     }
 }
-
-
-
-
-
 
 /** 
  * Opciones para el curso:
