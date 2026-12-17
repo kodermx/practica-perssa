@@ -6,6 +6,7 @@ namespace PracticaGitHub
 {
     public class EsperanzaVida
     {
+        //Agregar una opción para que el programa calcule cuantos años de vida le quedan al usuario según su edad y las horas de sueño diarias promedio.
         public static void CalcularVida(int edad, double horasSueno)
         {
             const int esperanzaVida = 80;
