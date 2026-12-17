@@ -22,7 +22,7 @@ while (true)
         case "2":
             Console.Write("Ingrese un número entero: ");
 
-            if (!int.TryParse(Console.ReadLine(), out int numero))
+            if (!int.TryParse(Console.ReadLine(), out int numeros))
             {
                 Console.WriteLine("Por favor, ingrese un número entero válido.");
                 break;
@@ -30,21 +30,26 @@ while (true)
 
             if (opcion == "1")
             {
-                var primos = Numeros.NumerosPrimos(numero);
-                Console.WriteLine($"Números primos hasta {numero}:");
-                Console.WriteLine(string.Join(", ", primos));
+                var primos2 = Numeros.NumerosPrimos(numeros);
+                Console.WriteLine($"Números primos hasta {numeros}:");
+                Console.WriteLine(string.Join(", ", primos2));
             }
             else
             {
-                var pares = Numeros.NumerosPares(numero);
-                Console.WriteLine($"Números pares hasta {numero}:");
-                Console.WriteLine(string.Join(", ", pares));
+                var pares2 = Numeros.NumerosPares(numeros);
+                Console.WriteLine($"Números pares hasta {numeros}:");
+                Console.WriteLine(string.Join(", ", pares2));
             }
 
             break;
 
         case "3":
+            break;
         case "4":
+            // imprimiros un saludo al usuario
+            Expectativas.ObtenerSaludo();
+            break;
+
         case "5":
         case "6":
             Console.WriteLine("Esta opción está pendiente de implementar.");
@@ -61,33 +66,8 @@ while (true)
     }
 }
 
-// solicita un número al usuario y muestra los números primos hasta ese número
 
-Console.WriteLine("Ingrese un número:");
-var input = Console.ReadLine();
-if (!int.TryParse(input, out int numero))
-{
-	Console.WriteLine("Por favor, ingrese un número válido.");
-	return;
-}
 
-// calcula los número primos hasta el número ingresado por el usuario
-var primos = PracticaGitHub.Numeros.NumerosPrimos(numero);
-Console.WriteLine($"Números primos hasta {numero}:");
-Console.WriteLine(string.Join(", ", primos));
-
-// calcula los números pares hasta el número ingresado por el usuario
-var pares = PracticaGitHub.Numeros.NumerosPares(numero);
-Console.WriteLine($"Números pares hasta {numero}:");
-Console.WriteLine(string.Join(", ", pares));
-
-// Agregar función para hacer lo mismo pero con números pares
-Console.WriteLine("Números pares hasta 10:");
-Console.WriteLine("Números pares hasta 50:");
-Console.WriteLine("Números pares hasta 30:");
-
-// imprimiros un saludo al usuario
-Expectativas.ObtenerSaludo();
 
 /** 
  * Opciones para el curso:
