@@ -62,6 +62,7 @@ while (true)
 }
 
 // solicita un número al usuario y muestra los números primos hasta ese número
+
 Console.WriteLine("Ingrese un número:");
 var input = Console.ReadLine();
 if (!int.TryParse(input, out int numero))
@@ -84,6 +85,9 @@ Console.WriteLine(string.Join(", ", pares));
 Console.WriteLine("Números pares hasta 10:");
 Console.WriteLine("Números pares hasta 50:");
 Console.WriteLine("Números pares hasta 30:");
+
+// imprimiros un saludo al usuario
+Expectativas.ObtenerSaludo();
 
 /** 
  * Opciones para el curso:
