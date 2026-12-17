@@ -1,31 +1,94 @@
-﻿// solicita un número al usuario y muestra los números primos hasta ese número
+﻿using System;
 using PracticaGitHub;
 
-Console.WriteLine("Ingrese un número:");
-var input = Console.ReadLine();
-if (!int.TryParse(input, out int numero))
+while (true)
 {
-	Console.WriteLine("Por favor, ingrese un número válido.");
-	return;
+    Console.WriteLine();
+    Console.WriteLine("=== MENÚ PRINCIPAL ===");
+    Console.WriteLine("1. Mostrar números primos");
+    Console.WriteLine("2. Ver la hora local y en Tokio");
+    Console.WriteLine("3. Mostrar números pares");
+    Console.WriteLine("4. Saludar en español y mandarín");
+    Console.WriteLine("5. Calcular días de vacaciones");
+    Console.WriteLine("6. Calcular años de vida restantes");
+    Console.WriteLine("0. Salir");
+    Console.Write("Seleccione una opción: ");
+
+    var opcion = Console.ReadLine()?.Trim();
+
+    switch (opcion)
+    {
+        case "1":
+
+            Console.Write("Ingrese un número entero: ");
+
+            if (!int.TryParse(Console.ReadLine(), out int numeros))
+            {
+                Console.WriteLine("Por favor, ingrese un número entero válido.");
+                break;
+            }
+
+            if (opcion == "1")
+            {
+                var primos2 = Numeros.NumerosPrimos(numeros);
+                Console.WriteLine($"Números primos hasta {numeros}:");
+                Console.WriteLine(string.Join(", ", primos2));
+            }
+            else
+            {
+                var pares2 = Numeros.NumerosPares(numeros);
+                Console.WriteLine($"Números pares hasta {numeros}:");
+                Console.WriteLine(string.Join(", ", pares2));
+            }
+
+            break;
+        case "2":
+
+
+            Console.WriteLine("Seleccione el formato de hora:");
+            Console.WriteLine("1. Formato largo");
+            Console.WriteLine("2. Formato corto");
+
+            var inputFormato = Console.ReadLine();
+
+            if (!int.TryParse(inputFormato, out int formato))
+            {
+                Console.WriteLine("Por favor, ingrese una opción válida.");
+                return;
+            }
+
+            // Llamar al método de la clase Fechas
+            PracticaGitHub.Fechas.MostrarHora(formato);
+
+            break;
+
+        case "3":
+            break;
+        case "4":
+            // imprimiros un saludo al usuario
+            Expectativas.ObtenerSaludo();
+            break;
+
+        case "5":
+        case "6":
+            Console.WriteLine("Esta opción está pendiente de implementar.");
+            break;
+
+        case "0":
+        case null:
+            Console.WriteLine("Programa finalizado.");
+            return;
+
+        default:
+            Console.WriteLine("Opción no válida. Elija un número del 0 al 6.");
+            break;
+    }
 }
 
-// calcula los número primos hasta el número ingresado por el usuario
-var primos = PracticaGitHub.Numeros.NumerosPrimos(numero);
-Console.WriteLine($"Números primos hasta {numero}:");
-Console.WriteLine(string.Join(", ", primos));
 
-// calcula los números pares hasta el número ingresado por el usuario
-var pares = PracticaGitHub.Numeros.NumerosPares(numero);
-Console.WriteLine($"Números pares hasta {numero}:");
-Console.WriteLine(string.Join(", ", pares));
 
-// Agregar función para hacer lo mismo pero con números pares
-Console.WriteLine("Números pares hasta 10:");
-Console.WriteLine("Números pares hasta 50:");
-Console.WriteLine("Números pares hasta 30:");
 
-// imprimiros un saludo al usuario
-Expectativas.ObtenerSaludo();
+
 
 /** 
  * Opciones para el curso:
