@@ -97,7 +97,9 @@ while (true)
 
             break;
         case "6":
-            Console.WriteLine("Esta opción está pendiente de implementar.");
+           
+
+            PracticaGitHub.Vacaciones.MostrarDiasDeVacaciones();
             break;
 
         case "0":
