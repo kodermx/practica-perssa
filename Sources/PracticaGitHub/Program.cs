@@ -6,8 +6,8 @@ while (true)
     Console.WriteLine();
     Console.WriteLine("=== MENÚ PRINCIPAL ===");
     Console.WriteLine("1. Mostrar números primos");
-    Console.WriteLine("2. Mostrar números pares");
-    Console.WriteLine("3. Ver la hora local y en Tokio");
+    Console.WriteLine("2. Ver la hora local y en Tokio");
+    Console.WriteLine("3. Mostrar números pares");
     Console.WriteLine("4. Saludar en español y mandarín");
     Console.WriteLine("5. Calcular días de vacaciones");
     Console.WriteLine("6. Calcular años de vida restantes");
@@ -19,7 +19,7 @@ while (true)
     switch (opcion)
     {
         case "1":
-        case "2":
+
             Console.Write("Ingrese un número entero: ");
 
             if (!int.TryParse(Console.ReadLine(), out int numeros))
@@ -40,6 +40,25 @@ while (true)
                 Console.WriteLine($"Números pares hasta {numeros}:");
                 Console.WriteLine(string.Join(", ", pares2));
             }
+
+            break;
+        case "2":
+
+
+            Console.WriteLine("Seleccione el formato de hora:");
+            Console.WriteLine("1. Formato largo");
+            Console.WriteLine("2. Formato corto");
+
+            var inputFormato = Console.ReadLine();
+
+            if (!int.TryParse(inputFormato, out int formato))
+            {
+                Console.WriteLine("Por favor, ingrese una opción válida.");
+                return;
+            }
+
+            // Llamar al método de la clase Fechas
+            PracticaGitHub.Fechas.MostrarHora(formato);
 
             break;
 
@@ -65,6 +84,8 @@ while (true)
             break;
     }
 }
+
+
 
 
 
