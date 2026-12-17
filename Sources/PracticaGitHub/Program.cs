@@ -94,6 +94,7 @@ while (true)
 
             // Calcula los años de vida restantes
             PracticaGitHub.EsperanzaVida.CalcularVida(edad, horasSueno);
+
             break;
         case "6":
             Console.WriteLine("Esta opción está pendiente de implementar.");
